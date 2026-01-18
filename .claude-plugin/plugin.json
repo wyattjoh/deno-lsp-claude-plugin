@@ -1,6 +1,6 @@
 {
   "name": "claude-deno-lsp",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Deno Language Server integration for Claude Code",
   "author": {
     "name": "Wyatt Johnson"

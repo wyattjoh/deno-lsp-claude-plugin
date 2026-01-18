@@ -15,7 +15,17 @@
     "initializationOptions": {
       "enable": true,
       "lint": true,
-      "unstable": false
+      "unstable": true
+    },
+    "settings": {
+      "deno": {
+        "enable": true,
+        "lint": true,
+        "suggest": {
+          "completeFunctionCalls": true,
+          "autoImports": true
+        }
+      }
     }
   }
 }
